@@ -1,0 +1,11 @@
+14:12:32.519[main] INFO  testCases.TC001_AccountRegistration - ****** Starting The Test Case******
+14:12:32.615[main] INFO  testCases.TC001_AccountRegistration - Clicked On MyAccount
+14:12:33.156[main] INFO  testCases.TC001_AccountRegistration - Clicked On Register
+14:12:33.158[main] INFO  testCases.TC001_AccountRegistration - Providing Customer Details....
+14:12:33.704[main] INFO  testCases.TC001_AccountRegistration - Validating expected message
+00:38:46.388[main] INFO  testCases.TC001_AccountRegistration - ****** Starting The Test Case ******
+00:38:46.480[main] INFO  testCases.TC001_AccountRegistration - Clicked On MyAccount
+00:38:47.046[main] INFO  testCases.TC001_AccountRegistration - Clicked On Register
+00:38:47.048[main] INFO  testCases.TC001_AccountRegistration - Providing Customer Details....
+00:38:48.993[main] INFO  testCases.TC001_AccountRegistration - Validating expected message...
+00:38:49.025[main] INFO  testCases.TC001_AccountRegistration - ***** Finished The Test Case *****

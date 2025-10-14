@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="All Test Suite">
+    <listeners>
+        <listener class-name="utilities.ExtentReportManager"/>
+    </listeners>
+    <test verbose="2" preserve-order="true" name="C:/Users/ahamd/IdeaProjects/NewSeleniumProject/src/test/java/testCases">
+        <parameter name="os" value="Window"/>
+        <parameter name="browser" value="Chrome"/>
+
+        <classes>
+<!--            <class name="testCases.TC001_AccountRegistration">-->
+<!--            <methods>-->
+<!--                <include name="verifyAccountRegistration"/>-->
+<!--            </methods>-->
+<!--        </class>-->
+            <class name="testCases.TC002_LoginTest"/>
+<!--            <class name="testCases.TC003_LoginDDT"/>-->
+            <class name="testCases.TC004_SearchItem"/>
+        </classes>
+    </test>
+</suite>

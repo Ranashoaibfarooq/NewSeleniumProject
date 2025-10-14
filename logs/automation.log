@@ -1,0 +1,7 @@
+23:35:03.949 [main] INFO  testCases.TC002_LoginTest - ***** Starting TC_002 ******
+23:35:04.320 [main] INFO  testCases.TC002_LoginTest - Clicked the LoginPage
+23:35:04.569 [main] INFO  testCases.TC002_LoginTest - Successfully Login
+23:35:05.319 [main] INFO  testCases.TC002_LoginTest - ***** Ending TC_002 ******
+23:35:08.666 [main] INFO  testCases.TC004_SearchItem - *****User Logged In*******
+23:35:08.666 [main] INFO  testCases.TC004_SearchItem - *****Start Searching Item*******
+23:35:09.143 [main] INFO  testCases.TC004_SearchItem - *****Ending Searching Item*******
