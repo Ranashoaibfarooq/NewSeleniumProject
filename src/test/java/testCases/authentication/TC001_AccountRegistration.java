@@ -4,9 +4,9 @@ import org.apache.logging.log4j.Logger;
 import org.apache.logging.log4j.LogManager;
 import org.testng.Assert;
 import org.testng.annotations.Test;
-import pageObjects.AccountRegistrationPage;
-import pageObjects.HomePage;
-import testBase.BaseClass;
+import Base.BaseClass;
+import pageObjects.Authentication.AccountRegistrationPage;
+import pageObjects.Authentication.HomePage;
 
 public class TC001_AccountRegistration extends BaseClass {
 

@@ -58,12 +58,12 @@ public class BaseClass {
         driver.manage().window().maximize();
     }
 
-    @AfterClass
-    public void tearDown() {
-        if (driver != null) {
-            driver.quit();
-        }
-    }
+//    @AfterClass
+//    public void tearDown() {
+//        if (driver != null) {
+//            driver.quit();
+//        }
+//    }
 
     public String randomString() {
         return RandomStringUtils.randomAlphabetic(5);

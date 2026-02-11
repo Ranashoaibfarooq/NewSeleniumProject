@@ -1,12 +1,10 @@
 package testCases;
 
-import org.openqa.selenium.WebDriver;
 import org.testng.annotations.Test;
-import pageObjects.HomePage;
-import pageObjects.LoginPage;
-import pageObjects.MyAccountPage;
-import pageObjects.SearchResultsPage;
-import testBase.BaseClass;
+import Base.BaseClass;
+import pageObjects.Authentication.HomePage;
+import pageObjects.Authentication.LoginPage;
+import pageObjects.Items.SearchResultsPage;
 
 @Test
 public class TC004_SearchItem extends BaseClass {

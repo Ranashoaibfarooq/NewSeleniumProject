@@ -2,10 +2,10 @@ package testCases;
 
 import org.testng.Assert;
 import org.testng.annotations.Test;
-import pageObjects.HomePage;
-import pageObjects.LoginPage;
-import pageObjects.MyAccountPage;
-import testBase.BaseClass;
+import Base.BaseClass;
+import pageObjects.Authentication.HomePage;
+import pageObjects.Authentication.LoginPage;
+import pageObjects.Authentication.MyAccountPage;
 
 public class TC002_LoginTest extends BaseClass {
     @Test
