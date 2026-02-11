@@ -1,12 +1,12 @@
-package testCases;
+package testCases.authenticaion;
 
 import org.apache.logging.log4j.Logger;
 import org.apache.logging.log4j.LogManager;
 import org.testng.Assert;
 import org.testng.annotations.Test;
-import pageObjects.AccountRegistrationPage;
-import pageObjects.HomePage;
-import testBase.BaseClass;
+import pageObjects.authenticaion.AccountRegistrationPage;
+import pageObjects.authenticaion.HomePage;
+import Base.BaseClass;
 
 public class TC001_AccountRegistration extends BaseClass {
 

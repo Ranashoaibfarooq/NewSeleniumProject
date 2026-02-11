@@ -1,7 +1,7 @@
-23:35:03.949 [main] INFO  testCases.TC002_LoginTest - ***** Starting TC_002 ******
-23:35:04.320 [main] INFO  testCases.TC002_LoginTest - Clicked the LoginPage
-23:35:04.569 [main] INFO  testCases.TC002_LoginTest - Successfully Login
-23:35:05.319 [main] INFO  testCases.TC002_LoginTest - ***** Ending TC_002 ******
-23:35:08.666 [main] INFO  testCases.TC004_SearchItem - *****User Logged In*******
-23:35:08.666 [main] INFO  testCases.TC004_SearchItem - *****Start Searching Item*******
-23:35:09.143 [main] INFO  testCases.TC004_SearchItem - *****Ending Searching Item*******
+19:57:58.657 [main] INFO  testCases.authenticaion.TC002_LoginTest - ***** Starting TC_002 ******
+19:57:59.058 [main] INFO  testCases.authenticaion.TC002_LoginTest - Clicked the LoginPage
+19:57:59.259 [main] INFO  testCases.authenticaion.TC002_LoginTest - Successfully Login
+19:58:00.187 [main] INFO  testCases.authenticaion.TC002_LoginTest - ***** Ending TC_002 ******
+19:58:03.493 [main] INFO  testCases.items.TC004_SearchItem - *****User Logged In*******
+19:58:03.493 [main] INFO  testCases.items.TC004_SearchItem - *****Start Searching Item*******
+19:58:04.688 [main] INFO  testCases.items.TC004_SearchItem - *****Ending Searching Item*******

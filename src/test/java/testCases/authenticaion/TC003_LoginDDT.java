@@ -1,12 +1,11 @@
-package testCases;
+package testCases.authenticaion;
 
-import org.apache.xmlbeans.impl.xb.xsdschema.Public;
 import org.testng.Assert;
 import org.testng.annotations.Test;
-import pageObjects.HomePage;
-import pageObjects.LoginPage;
-import pageObjects.MyAccountPage;
-import testBase.BaseClass;
+import pageObjects.authenticaion.HomePage;
+import pageObjects.authenticaion.LoginPage;
+import pageObjects.authenticaion.MyAccountPage;
+import Base.BaseClass;
 import utilities.DataProviders;
 
 public class TC003_LoginDDT extends BaseClass {

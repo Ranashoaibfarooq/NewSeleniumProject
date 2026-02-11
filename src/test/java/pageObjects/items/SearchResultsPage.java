@@ -1,5 +1,6 @@
-package pageObjects;
+package pageObjects.items;
 
+import Base.BasePage;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.FindBy;
@@ -8,7 +9,7 @@ import org.openqa.selenium.support.ui.WebDriverWait;
 
 import java.time.Duration;
 
-public class SearchResultsPage extends BasePage{
+public class SearchResultsPage extends BasePage {
 
     @FindBy(xpath = "//input[@placeholder='Search']")
     WebElement txtSerachItem;

@@ -1,13 +1,9 @@
-package pageObjects;
+package pageObjects.authenticaion;
 
-import org.apache.xmlbeans.impl.xb.xsdschema.Public;
-import org.openqa.selenium.By;
+import Base.BasePage;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.FindBy;
-
-import javax.swing.plaf.PanelUI;
-import java.sql.Driver;
 
 public class HomePage extends BasePage {
 
