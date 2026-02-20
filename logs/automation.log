@@ -1,7 +1,4 @@
-19:57:58.657 [main] INFO  testCases.authenticaion.TC002_LoginTest - ***** Starting TC_002 ******
-19:57:59.058 [main] INFO  testCases.authenticaion.TC002_LoginTest - Clicked the LoginPage
-19:57:59.259 [main] INFO  testCases.authenticaion.TC002_LoginTest - Successfully Login
-19:58:00.187 [main] INFO  testCases.authenticaion.TC002_LoginTest - ***** Ending TC_002 ******
-19:58:03.493 [main] INFO  testCases.items.TC004_SearchItem - *****User Logged In*******
-19:58:03.493 [main] INFO  testCases.items.TC004_SearchItem - *****Start Searching Item*******
-19:58:04.688 [main] INFO  testCases.items.TC004_SearchItem - *****Ending Searching Item*******
+17:29:05.713 [main] INFO  testCases.items.TC005_AddToCartTest - ***** User Logged In Successfully *****
+17:29:07.642 [main] INFO  testCases.items.TC005_AddToCartTest - First random product added
+17:29:08.491 [main] INFO  testCases.items.TC005_AddToCartTest - Second random product added
+17:29:08.506 [main] INFO  testCases.items.TC005_AddToCartTest - Cart Text: 2 item(s) - $725.20

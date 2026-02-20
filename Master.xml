@@ -16,7 +16,8 @@
 <!--        </class>-->
             <class name="testCases.authenticaion.TC002_LoginTest"/>
 <!--            <class name="testCases.authenticaion.TC003_LoginDDT"/>-->
-            <class name="testCases.items.TC004_SearchItem"/>
+<!--            <class name="testCases.items.TC004_SearchItem"/>-->
+            <class name="testCases.items.TC005_AddToCartTest"/>
         </classes>
     </test>
 </suite>

@@ -6,9 +6,9 @@ import pageObjects.authenticaion.LoginPage;
 import pageObjects.items.SearchResultsPage;
 import Base.BaseClass;
 
-@Test
-public class TC004_SearchItem extends BaseClass {
 
+public class TC004_SearchItem extends BaseClass {
+    @Test
     public void Verify_SearchItem() {
         //HomePage
         HomePage hp = new HomePage(driver);
